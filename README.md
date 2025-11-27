@@ -99,6 +99,7 @@ Program
 
 Output
 
+<img width="594" height="243" alt="image" src="https://github.com/user-attachments/assets/32dbbd0a-2bd3-4131-8509-c3a5d28cba7d" />
 
 Result
 
